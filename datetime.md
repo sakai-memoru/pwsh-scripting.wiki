@@ -1,7 +1,7 @@
 ## reference
 - https://stackoverflow.com/questions/38717490/convert-a-string-to-datetime-in-powershell
 
-## $dtm
+## `$dtm`
 
 ```pwsh
 PS G:\workspace> $dtm = get-date
@@ -9,7 +9,7 @@ PS G:\workspace> $dtm.ToString("yy-MM-dd HH:mm")
 23-01-29 20:36
 ```
 
-## \[datetime\] 
+## `[datetime]` 
 
 - class methods
 ```pwsh
