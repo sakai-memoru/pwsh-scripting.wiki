@@ -1,3 +1,14 @@
+## reference
+- https://stackoverflow.com/questions/38717490/convert-a-string-to-datetime-in-powershell
+
+## $dtm
+
+```pwsh
+PS G:\workspace> $dtm = get-date
+PS G:\workspace> $dtm.ToString("yy-MM-dd HH:mm")
+23-01-29 20:36
+```
+
 ## \[datetime\] 
 
 - class methods
@@ -9,11 +20,15 @@ Now              DaysInMonth      FromFileTimeUtc  Parse            TryParse
 Today            Equals           FromOADate       ParseExact       TryParseExact
 ```
 
-- [datetime]::Now
+- \[datetime\]::Now
+
 ```
 PS G:\workspace> [datetime]::Now
-                                                                                                      Sunday, 29 January 2023 8:31:09 PM   
+
+Sunday, 29 January 2023 8:31:09 PM   
 ```
+- System.DateTime Members
+
 ```
 PS G:\workspace> [datetime]::Now | gm
 
