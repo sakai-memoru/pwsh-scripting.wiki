@@ -36,10 +36,14 @@ PS G:\workspace> get-date -f "yy-MM-dd HH:mm"
 
 ```pwsh
 PS G:\workspace> $dtm = get-date
+PS G:\workspace> (get-date).GetType().Name
+DateTime
 PS G:\workspace> $dtm.ToString("yy-MM-dd HH:mm")
 23-01-29 20:36
 PS G:\workspace> '{0:yy-MM-dd HH:mm}' -f $dtm
 23-01-29 20:36
+PS G:\workspace> (get-date -f "yy-MM-dd HH:mm").GetType().Name
+String
 ```
 
 ## `[datetime]` 
