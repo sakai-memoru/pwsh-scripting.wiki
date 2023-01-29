@@ -2,6 +2,16 @@
 - https://stackoverflow.com/questions/38717490/convert-a-string-to-datetime-in-powershell
 - https://stackoverflow.com/questions/2249619/how-to-format-a-datetime-in-powershell
 
+## Noun: Date
+```
+PS G:\workspace> get-command -Noun date
+
+CommandType     Name                                               Version    Source
+-----------     ----                                               -------    ------
+Cmdlet          Get-Date                                           3.1.0.0    Microsoft.PowerShell.Utility
+Cmdlet          Set-Date                                           3.1.0.0    Microsoft.PowerShell.Utility
+```
+
 ## `Get-Date`
 - `help get-date`
 ```
