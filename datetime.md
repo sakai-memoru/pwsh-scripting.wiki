@@ -2,6 +2,26 @@
 - https://stackoverflow.com/questions/38717490/convert-a-string-to-datetime-in-powershell
 - https://stackoverflow.com/questions/2249619/how-to-format-a-datetime-in-powershell
 
+## `Get-Date`
+- `help get-date`
+```
+PS G:\workspace> help get-date
+
+NAME
+    Get-Date
+
+SYNTAX
+    Get-Date [[-Date] <datetime>] [-Year <int>] [-Month <int>] [-Day <int>] [-Hour <int>] [-Minute
+    <int>] [-Second <int>] [-Millisecond <int>] [-DisplayHint {Date | Time | DateTime}] [-Format
+    <string>]  [<CommonParameters>]
+```
+- `Get-Date -format "yy-MM-dd HH:mm"`
+
+```
+PS G:\workspace> get-date -f "yy-MM-dd HH:mm"
+23-01-29 20:47
+```
+
 ## `$dtm`
 
 ```pwsh
