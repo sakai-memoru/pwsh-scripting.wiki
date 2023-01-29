@@ -1,4 +1,4 @@
-## [datetime] 
+## \[datetime\] 
 
 - class methods
 ```pwsh
