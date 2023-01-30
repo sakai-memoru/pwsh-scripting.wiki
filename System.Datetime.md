@@ -2,7 +2,9 @@
 - https://stackoverflow.com/questions/38717490/convert-a-string-to-datetime-in-powershell
 - https://stackoverflow.com/questions/2249619/how-to-format-a-datetime-in-powershell
 
-## Noun: Date
+## cmdlet
+
+### `get-command -Noun date`
 ```
 PS G:\workspace> get-command -Noun date
 
@@ -12,8 +14,9 @@ Cmdlet          Get-Date                                           3.1.0.0    Mi
 Cmdlet          Set-Date                                           3.1.0.0    Microsoft.PowerShell.Utility
 ```
 
-## `Get-Date`
+### `Get-Date`
 - `help get-date`
+
 ```
 PS G:\workspace> help get-date
 
@@ -25,6 +28,7 @@ SYNTAX
     <int>] [-Second <int>] [-Millisecond <int>] [-DisplayHint {Date | Time | DateTime}] [-Format
     <string>]  [<CommonParameters>]
 ```
+
 - `Get-Date -format "yy-MM-dd HH:mm"`
 
 ```
@@ -32,12 +36,12 @@ PS G:\workspace> get-date -f "yy-MM-dd HH:mm"
 23-01-29 20:47
 ```
 
-## `$dtm`
+## define a variable: `$dtm`
 
 ```pwsh
 PS G:\workspace> $dtm = get-date
-PS G:\workspace> (get-date).GetType().Name
-DateTime
+PS G:\workspace> (get-date).GetType().Fullname
+System.DateTime
 PS G:\workspace> $dtm.ToString("yy-MM-dd HH:mm")
 23-01-29 20:36
 PS G:\workspace> '{0:yy-MM-dd HH:mm}' -f $dtm
@@ -46,9 +50,10 @@ PS G:\workspace> (get-date -f "yy-MM-dd HH:mm").GetType().Name
 String
 ```
 
-## `[datetime]` 
+##  Class methods: `[datetime]` 
 
 - class methods
+	- type `[datetime]::` and ctrl+space
 ```pwsh
 PS G:\workspace> [datetime]::
 MaxValue         UtcNow           FromBinary       IsLeapYear       ReferenceEquals
@@ -57,7 +62,7 @@ Now              DaysInMonth      FromFileTimeUtc  Parse            TryParse
 Today            Equals           FromOADate       ParseExact       TryParseExact
 ```
 
-- \[datetime\]::Now
+- `[datetime]::Now`
 
 ```
 PS G:\workspace> [datetime]::Now
