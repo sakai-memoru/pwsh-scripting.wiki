@@ -72,7 +72,37 @@ SYNTAX
 ALIASES
     sls
 ```
- 
+
+### `Join-String`
+```powershell
+PowerShell 7.3.2
+PS C:\Users\sakai> help join-string
+
+NAME
+    Join-String
+
+SYNOPSIS
+    Combines objects from the pipeline into a single string.
+
+SYNTAX
+    Join-String [[-Property] <Microsoft.PowerShell.Commands.PSPropertyExpression>] [[-Separator] <System.String>]
+    [-DoubleQuote] [-InputObject <System.Management.Automation.PSObject[]>] [-OutputPrefix <System.String>]
+    [-OutputSuffix <System.String>] [-UseCulture] [<CommonParameters>]
+    
+```
+- Example
+```powershell
+$obj = [pscustomobject] @{Name = "Joe"; Age = 42}
+$parms = @{
+  Property = "Name"
+  FormatString = '  ${0}'
+  OutputPrefix = "class {`n"
+  OutputSuffix = "`n}`n"
+  Separator = "`n"
+}
+
+$obj.PSObject.Properties | Join-String @parms
+```kkgg
 
 ## Define a variable: `$str`
 
